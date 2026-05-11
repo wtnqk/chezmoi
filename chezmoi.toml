@@ -1,0 +1,11 @@
+sourceDir = "/Users/wtnqk/Projects/dotfiles"
+
+[data]
+  profile = "personal"
+  git_name = "wtnqk"
+  git_email = "okgoglehisiri@gmail.com"
+  git_signingkey = ""
+
+[age]
+  identity = "~/.age/key.txt"
+  recipient = "age16azf6jlnpdsdrmxrmfkuujxmu70g6cdh40c9dh9m7jwlx60zhdxs5968c4"
